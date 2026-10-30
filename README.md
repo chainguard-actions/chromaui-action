@@ -6,10 +6,10 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 
 ## Versions
 
-| Version | Tag | Upstream commit |
-|---------|-----|-----------------|
-| v1 | [`v1`](https://github.com/chainguard-actions/chromaui-action/tree/v1) | [`c93e0bc`](https://github.com/chromaui/action/commit/c93e0bc3a63aa176e14a75b61a31847cbfdd341c) |
-| v11.27.0 | [`v11.27.0`](https://github.com/chainguard-actions/chromaui-action/tree/v11.27.0) | [`c93e0bc`](https://github.com/chromaui/action/commit/c93e0bc3a63aa176e14a75b61a31847cbfdd341c) |
+| Version | Tag | Upstream commit | Hardening report |
+|---------|-----|-----------------|------------------|
+| v1 | [`v1`](https://github.com/chainguard-actions/chromaui-action/tree/v1) | [`c93e0bc`](https://github.com/chromaui/action/commit/c93e0bc3a63aa176e14a75b61a31847cbfdd341c) | [`HARDENING.md`](https://github.com/chainguard-actions/chromaui-action/blob/v1/HARDENING.md) |
+| v11.27.0 | [`v11.27.0`](https://github.com/chainguard-actions/chromaui-action/tree/v11.27.0) | [`c93e0bc`](https://github.com/chromaui/action/commit/c93e0bc3a63aa176e14a75b61a31847cbfdd341c) | [`HARDENING.md`](https://github.com/chainguard-actions/chromaui-action/blob/v11.27.0/HARDENING.md) |
 
 ## Privacy
 
